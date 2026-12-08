@@ -5734,7 +5734,7 @@
 			(uuid "1c6f279b-043f-4429-bf20-4915a095c45b")
 		)
 		(instances
-			(project ""
+			(project "capteur_humidite"
 				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
 					(reference "U3")
 					(unit 1)
@@ -5871,7 +5871,7 @@
 			(uuid "4f9d7bd6-e2ce-4f6b-9f53-168bf8b758e0")
 		)
 		(instances
-			(project ""
+			(project "capteur_humidite"
 				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
 					(reference "#PWR02")
 					(unit 1)
@@ -5941,7 +5941,7 @@
 			(uuid "3de40043-f374-48e4-babd-80ab1f34511e")
 		)
 		(instances
-			(project ""
+			(project "capteur_humidite"
 				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
 					(reference "C1")
 					(unit 1)
@@ -6007,9 +6007,75 @@
 			(uuid "afecbfc7-5101-4814-b99b-0feb961601bb")
 		)
 		(instances
-			(project ""
+			(project "capteur_humidite"
 				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
 					(reference "#PWR04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 166.37 148.59 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2c9d59e3-7522-4570-a970-ac74ad5b3949")
+		(property "Reference" "#PWR018"
+			(at 166.37 154.94 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "GND"
+			(at 166.37 153.67 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 166.37 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 166.37 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 166.37 148.59 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "6854e63c-b70e-4e29-a7b8-01ba112c4f76")
+		)
+		(instances
+			(project "capteur_humidite"
+				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -6359,7 +6425,7 @@
 			(uuid "361ed89b-d2c2-4b30-b406-e427f80436ce")
 		)
 		(instances
-			(project ""
+			(project "capteur_humidite"
 				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
 					(reference "R1")
 					(unit 1)
@@ -7034,7 +7100,7 @@
 			(uuid "1ec9506d-15d1-4acc-84d4-3a721bcb8a89")
 		)
 		(instances
-			(project ""
+			(project "capteur_humidite"
 				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
 					(reference "C2")
 					(unit 1)
@@ -7171,7 +7237,7 @@
 			(uuid "ad00ac3e-9564-4173-a2bd-46720206efcf")
 		)
 		(instances
-			(project ""
+			(project "capteur_humidite"
 				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
 					(reference "C3")
 					(unit 1)
@@ -7639,7 +7705,7 @@
 			(uuid "eb384cb6-50d3-46d3-a9bf-1c8effb2b7e8")
 		)
 		(instances
-			(project ""
+			(project "capteur_humidite"
 				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
 					(reference "#PWR01")
 					(unit 1)
@@ -8038,7 +8104,7 @@
 			(uuid "7a47133d-a4a2-4b4a-8173-c03e5582573f")
 		)
 		(instances
-			(project ""
+			(project "capteur_humidite"
 				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
 					(reference "U1")
 					(unit 1)
@@ -8172,7 +8238,7 @@
 			(uuid "8021ebef-404e-42ea-b240-1d5ea2e9ef6e")
 		)
 		(instances
-			(project ""
+			(project "capteur_humidite"
 				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
 					(reference "#FLG01")
 					(unit 1)
@@ -8654,7 +8720,7 @@
 			(uuid "e9331c75-334e-4a7d-b15c-3c266714fd31")
 		)
 		(instances
-			(project ""
+			(project "capteur_humidite"
 				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
 					(reference "#PWR05")
 					(unit 1)
@@ -8866,7 +8932,7 @@
 			(uuid "f9f3709c-af90-40e7-9717-1a65648b829f")
 		)
 		(instances
-			(project ""
+			(project "capteur_humidite"
 				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
 					(reference "J1")
 					(unit 1)
@@ -8932,7 +8998,7 @@
 			(uuid "29c8528d-472b-407a-869f-d4e7550986eb")
 		)
 		(instances
-			(project ""
+			(project "capteur_humidite"
 				(path "/d3e105cc-f968-4aaa-9a0b-9256c3bc8c50"
 					(reference "#PWR03")
 					(unit 1)
