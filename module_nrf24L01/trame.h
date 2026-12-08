@@ -7,11 +7,11 @@
 #define TRAME_VERSION  1
 
 
-#define ETAT_DHT11     (1u << 0)
-#define ETAT_PT100     (1u << 1)
-#define ETAT_IDUINO    (1u << 2)
-#define ETAT_MHZ16     (1u << 3)
-#define ETAT_TEMT6000  (1u << 4)
+#define ETAT_DHT11     (1u << 0) /*00001*/
+#define ETAT_PT100     (1u << 1) /*00010*/
+#define ETAT_IDUINO    (1u << 2)/*00100*/
+#define ETAT_MHZ16     (1u << 3)/*01000*/
+#define ETAT_TEMT6000  (1u << 4)/*10000*/
 
 /* "packed" : pas d'octets de remplissage entre les champs, pour que la
  * trame fasse exactement la même taille et la même disposition partout. */
